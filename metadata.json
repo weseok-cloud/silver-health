@@ -1,0 +1,8 @@
+{
+  "name": "●노인을 위한 채널 만들기●",
+  "description": "An AI-powered platform to generate health content for seniors, including topic selection, internet-based research, video scripts, and high-quality image generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
